@@ -1,11 +1,7 @@
 import React, { useState } from 'react';
 
 const BotListManager = () => {
-  const [bots, setBots] = useState([
-    { id: 1, name: "Email Extractor", status: "Running", task: "Extracting emails" },
-    { id: 2, name: "Notification Sender", status: "Completed", task: "Sending notifications" },
-    { id: 3, name: "Data Analyzer", status: "Stopped", task: "Analyzing data" }
-  ]);
+  const [bots, setBots] = useState([]);
 
   const triggerJob = () => {
     const newBot = {
